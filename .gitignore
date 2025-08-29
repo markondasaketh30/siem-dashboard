@@ -1,0 +1,6 @@
+results/
+*.log
+*.csv
+*.pcap
+__pycache__/
+*.pyc
